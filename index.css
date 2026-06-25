@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    margin: 0 auto;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #e3e3e3;
+}
+
+.container {
+    background: #fff;
+    padding: 30px 50px;
+    max-width: 50%;
+    border-radius: 10px;
+    margin-top: 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 3px 3px 12px gray;
+    height: auto;
+}
+
+.todo-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-btn {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+input:focus {
+    border: 3px solid green;
+}
+
+input {
+    border: 2px solid rgb(214, 201, 201);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 18px;
+    width: 70%;
+    word-wrap: normal;
+}
+
+.btn {
+    background-color: rgb(15, 121, 15);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    padding: 10px 15px;
+    font-size: 15px;
+}
+
+.action-btn {
+    display: none;
+}
+
+.btn:hover {
+    transform: scale(1.0);
+    box-shadow: 0 0 5px green;
+}
+
+#outcome {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+#outcome li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    gap: 10px;
+}
+
+#outcome li span {
+    flex: 1;
+    text-align: left;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    min-width: 0; 
+    font-weight: bold;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: blue;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .container {
+        min-width: 95%;
+    }
+    .input-btn {
+        position: relative;
+        right: 20px;
+    }
+}
